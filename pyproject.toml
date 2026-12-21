@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-hybrid-search-demo"
+version = "0.1.0"
+description = "Hybrid BM25 + dense retrieval RAG demo with cited extractive answers"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+rag-hybrid = "rag_hybrid.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
